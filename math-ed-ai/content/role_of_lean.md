@@ -26,21 +26,21 @@ They propose three categories of proof schemes: <a class="green" href="#scheme-e
 
 <figure class="scheme-tree" id="scheme-external">
 <img src="images/proof-schemes-external.png" alt="External conviction proof schemes: ritual, authoritarian, symbolic.">
-<figcaption>External conviction proof schemes (Harel &amp; Sowder, 1998).</figcaption>
+<figcaption>External conviction proof schemes. Adapted from Harel &amp; Sowder (1998).</figcaption>
 </figure>
 
  When students maintain an **external proof scheme** to gain conviction in a proof, they believe a proof is true because: 1) the appearance of the argument is ritualistic (e.g., a math proof usually will have symbols in it, so a proof with no symbols is not a real proof), 2) an authority claimed it was true (e.g., a theorem appears in a textbook), or 3) the symbolic form of the argument (e.g., manipulating symbols without understanding the problem). Accepting a theorem as true because a compiling Lean proof exists could use an authoritarian proof scheme. Harel and Sowder ([1998](https://mathweb.ucsd.edu/~harel/Students%27%20Proof%20Schemes.pdf)) note that sometimes, an *authoritarian proof scheme* is necessary when a student is introduced to completely new content. However, generally when students use external proof schemes, they "are unlikely to gain confidence in their ability to create mathematics" ([Harel & Sowder, 1998](https://mathweb.ucsd.edu/~harel/Students%27%20Proof%20Schemes.pdf)).
 
 <figure class="scheme-tree" id="scheme-empirical">
 <img src="images/proof-schemes-empirical.png" alt="Empirical proof schemes: inductive, perceptual.">
-<figcaption>Empirical proof schemes (Harel &amp; Sowder, 1998).</figcaption>
+<figcaption>Empirical proof schemes. Adapted from Harel &amp; Sowder (1998).</figcaption>
 </figure>
 
 **Empirical proof schemes** emerge when students are convinced by a proof through “appeals to physical facts or sensory experiences” ([Harel & Sowder, 1998](https://mathweb.ucsd.edu/~harel/Students%27%20Proof%20Schemes.pdf)). Students possess an *inductive proof scheme* when they use one or more specific examples to convince themselves of a theorem. When using a *perceptual proof scheme*, a student will perceive the objects, but not the mathematical relationships between them. For example, a student may believe a triangle has two equal sides because it looks like that in the figure, rather than deductively establishing that the triangle is isosceles from its angle measurements.
 
 <figure class="scheme-tree" id="scheme-analytical">
-<img src="images/proof-schemes-analytical.png" alt="Analytical proof schemes: transformational (internalized, interiorized, restrictive, with contextual, generic, constructive and spatial) and axiomatic (intuitive-axiomatic, structural, axiomatizing).">
-<figcaption>Analytical proof schemes (Harel &amp; Sowder, 1998).</figcaption>
+<img src="images/proof-schemes-analytical.png" alt="Analytical proof schemes: transformational, axiomatic.">
+<figcaption>Analytical proof schemes. Adapted from Harel &amp; Sowder (1998).</figcaption>
 </figure>
 
 **Analytical proof schemes** encompass the spirit of mathematical proof, applying logical deductions to reach a conclusion. Harel and Sowder ([1998](https://mathweb.ucsd.edu/~harel/Students%27%20Proof%20Schemes.pdf)) identify two high-level subcategories: *transformational* and *axiomatic* proof schemes. When students perform goal-oriented transformations to objects in a proof and anticipate their consequences, they are engaging in the proof via a *transformational proof scheme*. For example, a student reasoning about the rank of a matrix may transform it into reduced row-echelon form, recognizing that this transformation preserves rank and this form may be more conducive to accomplishing the proof's goal. On the other hand, an *axiomatic proof scheme* involves understanding that mathematical statements are derived from a set of basic axioms and undefined terms. 
